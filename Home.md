@@ -1,6 +1,8 @@
 Welcome to the Adafruit_BluefruitLE_nRF51 wiki!
 
-For the fastest data rates (~800 bytes/second), I discovered this works well:
+[[Add to Arduino Library]]
 
-    m_ble.sendCommandCheckOK("AT+GAPINTERVALS=8,15,25,500");
+[[Data Rates]]
+
+
 
